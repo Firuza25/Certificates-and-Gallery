@@ -1,0 +1,127 @@
+/* Общие стили */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Roboto", sans-serif;
+  background: radial-gradient(circle at top, #0a0f1f 0%, #03050a 70%);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Контейнер */
+.app-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Заголовок */
+h1 {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 35px;
+  background: linear-gradient(90deg, #4d7cff, #7df5ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Поле поиска */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.search-input {
+  width: 420px;
+  padding: 14px 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  color: #ffffff;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #4d7cff;
+  background: rgba(255,255,255,0.12);
+  outline: none;
+}
+
+/* Галерея */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+  padding: 10px;
+}
+
+/* Карточка NFT */
+.nft-card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.4);
+  transition: 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.nft-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.55);
+  border-color: #4d7cff;
+}
+
+/* Неоновая подсветка при наведении */
+.nft-card::before {
+  content: "";
+  position: absolute;
+  top: -60%;
+  left: -60%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(77,124,255,0.28), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.nft-card:hover::before {
+  opacity: 1;
+}
+
+/* Картинка */
+.nft-card img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+}
+
+/* Название NFT */
+.nft-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+/* Описание */
+.nft-desc {
+  font-size: 13px;
+  color: #d8e2ff;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+/* Параметры */
+.nft-info {
+  font-size: 14px;
+  color: #9eb6ff;
+  margin-bottom: 6px;
+}
